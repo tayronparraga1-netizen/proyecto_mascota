@@ -1,3 +1,11 @@
+# ==========================================
+# PROGRAMA: GESTION DE MASCOTAS
+# ARCHIVO PRINCIPAL
+# Estudiante: TAYRON JAVIER PARRAGA ZAMBRANO
+# Carrera: Tecnologia de la Informacion
+# ==========================================
+
+# Importar la clase Mascota
 from mascota import Mascota
 
 
