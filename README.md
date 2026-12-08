@@ -64,5 +64,3 @@ ordenado, reutilizable y facil de ampliar cuando se necesita
 trabajar con varias mascotas o agregar nuevas funcionalidades.
 
 
-
-5. Ejemplo de ejecución
